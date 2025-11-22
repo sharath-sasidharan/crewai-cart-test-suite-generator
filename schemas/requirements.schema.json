@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RequirementsList",
+  "type": "array",
+  "minItems": 8,
+  "items": {
+    "type": "object",
+    "required": ["id", "description", "priority", "category"],
+    "properties": {
+      "id": { "type": ["string", "number"] },
+      "description": { "type": "string", "minLength": 5 },
+      "priority": { "type": "string", "enum": ["P0", "P1", "P2", "High", "Medium", "Low"] },
+      "category": { "type": "string", "minLength": 2 },
+      "notes": { "type": "string" }
+    },
+    "additionalProperties": true
+  }
+}
+
+

@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TestCasesList",
+  "type": "array",
+  "minItems": 15,
+  "items": {
+    "type": "object",
+    "required": ["title", "scenario_type", "steps", "expected_result"],
+    "properties": {
+      "title": { "type": "string", "minLength": 3 },
+      "scenario_type": { "type": "string", "enum": ["positive", "negative", "boundary"] },
+      "steps": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 },
+        "minItems": 1
+      },
+      "data": { "type": ["object", "null" ] },
+      "expected_result": { "type": "string", "minLength": 3 }
+    },
+    "additionalProperties": true
+  }
+}
+
+

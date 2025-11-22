@@ -1,0 +1,13 @@
+{
+  "name": "crewai-project-api-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate:postman": "node scripts/generate_postman_collection.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+
+
